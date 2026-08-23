@@ -3,464 +3,587 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Murugu Matric Higher Secondary School | Think Good, Do Good</title>
-    <meta name="description" content="Leading Matriculation Education from LKG to 12th in Tirupur. Affordable, high-quality education building responsible global citizens.">
-    
+    <title>LIMBO'S APP | 12th TN State Board Textbooks (English Medium)</title>
+    <meta name="description" content="LIMBO'S APP - All-in-one easy access e-library for Tamil Nadu State Board 12th Standard English Medium textbooks with interactive digital textbook reader, full PDF archive mirror, progress tracker, and formula sheets.">
+    <meta name="theme-color" content="#090d16">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="images/limbo_avatar.png">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
-    
-    <!-- FontAwesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;600;700;800;900&family=Fira+Code:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Main Stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="theme-dark">
 
-    <!-- Header & Navbar -->
-    <header class="header" id="header">
-        <div class="container nav-container">
-            <a href="#" class="logo">
-                <i class="fa-solid fa-graduation-cap"></i>
-                <div class="logo-text">
-                    <h1>Murugu</h1>
-                    <p>Matric Hr Sec School</p>
+    <!-- Background Ambient Atmospheric Glows -->
+    <div class="glow-bg glow-1"></div>
+    <div class="glow-bg glow-2"></div>
+
+    <!-- Main Header -->
+    <header class="app-header">
+        <div class="header-container">
+            <div class="brand" title="LIMBO'S APP">
+                <div class="limbo-avatar-wrapper">
+                    <img src="images/limbo_avatar.png" alt="Limbo" class="limbo-avatar-img">
                 </div>
-            </a>
-            
-            <div class="nav-menu" id="nav-menu">
-                <ul class="nav-list">
-                    <li><a href="#home" class="nav-link active">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#academics" class="nav-link">Academics</a></li>
-                    <li><a href="#facilities" class="nav-link">Facilities</a></li>
-                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
+                <div class="brand-info">
+                    <div class="brand-badge"><i class="fa-solid fa-certificate"></i> TN SCERT • +2 HSC (English Medium)</div>
+                    <div class="limbo-brand-title">LIMBO'S APP</div>
+                </div>
             </div>
 
-            <div class="nav-actions">
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">
-                    <i class="fa-solid fa-moon"></i>
+            <!-- Global Search Bar -->
+            <div class="search-wrapper">
+                <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                <input type="text" id="global-search" placeholder="Search textbooks, subjects, chapters (e.g. Matrices, Optics, Python, Metallurgy)..." autocomplete="off">
+                <button id="clear-search" class="clear-search-btn" title="Clear Search" style="display: none;">
+                    <i class="fa-solid fa-xmark"></i>
                 </button>
-                <a href="#contact" class="btn btn-primary nav-btn">Admissions</a>
-                <button class="menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
-                    <i class="fa-solid fa-bars"></i>
+            </div>
+
+            <!-- Header Quick Actions -->
+            <div class="header-actions">
+                <button id="btn-open-formulas" class="action-btn" title="Quick Formulas & Summary">
+                    <i class="fa-solid fa-bolt-lightning"></i>
+                    <span class="btn-text">Formulas</span>
+                </button>
+
+                <button id="btn-open-timer" class="action-btn timer-btn" title="Study Focus & Exam Countdown">
+                    <i class="fa-solid fa-stopwatch"></i>
+                    <span class="btn-text">Study Mode</span>
+                    <span class="pulse-dot"></span>
+                </button>
+
+                <button id="btn-open-papers" class="action-btn" title="Model & Past Question Papers">
+                    <i class="fa-solid fa-file-lines"></i>
+                    <span class="btn-text">Model Papers</span>
+                </button>
+
+                <button id="theme-toggle-btn" class="theme-toggle-btn" title="Toggle Dark/Light Mode" aria-label="Toggle Theme">
+                    <i class="fa-solid fa-sun"></i>
                 </button>
             </div>
         </div>
     </header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-bg">
-            <img src="https://lh3.googleusercontent.com/p/AF1QipNFEe4ol1aJBvNrqe8umtGvUe9x6LBkHVQXN29t=w1920-h1080-k-no" alt="School Campus" loading="lazy">
-            <div class="hero-overlay"></div>
-        </div>
-        <div class="container hero-content">
-            <div class="hero-glass reveal">
-                <span class="motto"><i class="fa-solid fa-star"></i> Think Good, Do Good</span>
-                <h1 class="hero-title">Murugu Matric <br>Hr Sec School</h1>
-                <p class="hero-subtitle">Leading Matriculation Education from LKG to 12th in Tirupur.</p>
-                <div class="hero-buttons">
-                    <a href="#contact" class="btn btn-primary btn-lg">Admissions Open</a>
-                    <a href="#gallery" class="btn btn-outline btn-lg">Explore Campus</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="section about-section">
-        <div class="container">
-            <div class="about-grid">
-                <div class="about-content reveal-left">
-                    <h2 class="section-title">About Our Institution</h2>
-                    <p class="section-description">Established in 2010, Murugu Matric Higher Secondary School is a premier co-educational institution in Tirupur. We blend academic excellence with strong moral values to shape the leaders of tomorrow.</p>
+    <!-- Main Application Container -->
+    <main class="app-main">
+        <!-- Hero & Quick Stats Banner -->
+        <section class="hero-banner">
+            <div class="hero-content">
+                <div class="hero-left">
+                    <div class="hero-tag">
+                        <i class="fa-solid fa-book-open-reader"></i> LIMBO'S 12TH STATE BOARD E-LIBRARY
+                    </div>
+                    <h2 class="hero-headline">All 12th Standard English Medium Textbooks</h2>
+                    <p class="hero-desc">Explore complete Tamil Nadu State Board (TN SCERT / Samacheer Kalvi) English medium textbooks across Science, Commerce, Arts, Computer Science & Languages. Read full digital chapter lessons with solved examples, access full flipbook mirrors, track syllabus progress, and revise formulas.</p>
                     
-                    <div class="stats-container">
-                        <div class="stat-box">
-                            <h3 class="stat-number" data-target="2010">2010</h3>
-                            <p>Established</p>
-                        </div>
-                        <div class="stat-box">
-                            <h3 class="stat-number" data-target="1500">0</h3><span>+</span>
-                            <p>Students</p>
-                        </div>
-                        <div class="stat-box">
-                            <h3 class="stat-number" data-target="100">0</h3><span>%</span>
-                            <p>Pass Rate</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="about-image reveal-right">
-                    <div class="image-wrapper glass-border">
-                        <img src="images/classroom.png" alt="Students in Classroom" loading="lazy">
-                        <div class="experience-badge">
-                            <span>14+ Years of</span>
-                            <strong>Excellence</strong>
-                        </div>
-                    </div>
-                </div>
-            </div>
-
-            <!-- Vision & Mission -->
-            <div class="vision-mission reveal-up">
-                <div class="vm-card">
-                    <div class="icon-box"><i class="fa-solid fa-eye"></i></div>
-                    <h3>Our Vision</h3>
-                    <p>To provide affordable, high-quality education for all, empowering students to reach their full potential in a dynamic world.</p>
-                </div>
-                <div class="vm-card">
-                    <div class="icon-box"><i class="fa-solid fa-bullseye"></i></div>
-                    <h3>Our Mission</h3>
-                    <p>To build responsible, value-driven global citizens through holistic education, innovative teaching, and character building.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Academics Section -->
-    <section id="academics" class="section bg-light academics-section">
-        <div class="container">
-            <div class="section-header reveal-up">
-                <h2 class="section-title text-center">Academic Excellence</h2>
-                <p class="section-description text-center">Tamil Nadu Matriculation syllabus with a focus on smart learning and concept-based education.</p>
-            </div>
-
-            <div class="academics-grid">
-                <div class="academic-card reveal-up">
-                    <div class="card-bg"></div>
-                    <div class="card-content">
-                        <i class="fa-solid fa-shapes"></i>
-                        <h3>Kindergarten</h3>
-                        <p>LKG & UKG</p>
-                        <ul class="feature-list">
-                            <li><i class="fa-solid fa-check"></i> Play-way method</li>
-                            <li><i class="fa-solid fa-check"></i> Motor skills development</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="academic-card reveal-up" style="transition-delay: 0.1s;">
-                    <div class="card-bg"></div>
-                    <div class="card-content">
-                        <i class="fa-solid fa-book-open"></i>
-                        <h3>Primary & Middle</h3>
-                        <p>1st to 8th Standard</p>
-                        <ul class="feature-list">
-                            <li><i class="fa-solid fa-check"></i> Concept-based learning</li>
-                            <li><i class="fa-solid fa-check"></i> Smart classrooms</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="academic-card reveal-up" style="transition-delay: 0.2s;">
-                    <div class="card-bg"></div>
-                    <div class="card-content">
-                        <i class="fa-solid fa-microscope"></i>
-                        <h3>Secondary</h3>
-                        <p>9th & 10th Standard</p>
-                        <ul class="feature-list">
-                            <li><i class="fa-solid fa-check"></i> Board exam preparation</li>
-                            <li><i class="fa-solid fa-check"></i> Practical labs</li>
-                        </ul>
-                    </div>
-                </div>
-                <div class="academic-card reveal-up" style="transition-delay: 0.3s;">
-                    <div class="card-bg"></div>
-                    <div class="card-content">
-                        <i class="fa-solid fa-user-graduate"></i>
-                        <h3>Higher Secondary</h3>
-                        <p>11th & 12th Standard</p>
-                        <ul class="feature-list">
-                            <li><i class="fa-solid fa-check"></i> Science Stream</li>
-                            <li><i class="fa-solid fa-check"></i> Commerce Stream</li>
-                            <li><i class="fa-solid fa-check"></i> Arts Stream</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Facilities Section -->
-    <section id="facilities" class="section facilities-section">
-        <div class="container">
-            <div class="section-header reveal-up">
-                <h2 class="section-title text-center">Facilities & Activities</h2>
-                <p class="section-description text-center">We provide a comprehensive environment for holistic development.</p>
-            </div>
-
-            <div class="facilities-grid">
-                <div class="facility-item reveal-up">
-                    <div class="icon-circle"><i class="fa-solid fa-laptop-code"></i></div>
-                    <h3>Smart Labs</h3>
-                    <p>State-of-the-art computer and science laboratories.</p>
-                </div>
-                <div class="facility-item reveal-up" style="transition-delay: 0.1s;">
-                    <div class="icon-circle"><i class="fa-solid fa-futbol"></i></div>
-                    <h3>Sports Complex</h3>
-                    <p>Extensive grounds for volleyball and athletics.</p>
-                </div>
-                <div class="facility-item reveal-up" style="transition-delay: 0.2s;">
-                    <div class="icon-circle"><i class="fa-solid fa-om"></i></div>
-                    <h3>Yoga & Wellness</h3>
-                    <p>Regular yoga sessions for mental and physical well-being.</p>
-                </div>
-                <div class="facility-item reveal-up" style="transition-delay: 0.3s;">
-                    <div class="icon-circle"><i class="fa-solid fa-hand-fist"></i></div>
-                    <h3>Martial Arts</h3>
-                    <p>Training in Karate and traditional Silambam.</p>
-                </div>
-                <div class="facility-item reveal-up" style="transition-delay: 0.4s;">
-                    <div class="icon-circle"><i class="fa-solid fa-chess-knight"></i></div>
-                    <h3>Indoor Games</h3>
-                    <p>Chess and carrom facilities.</p>
-                </div>
-                <div class="facility-item reveal-up" style="transition-delay: 0.5s;">
-                    <div class="icon-circle"><i class="fa-solid fa-masks-theater"></i></div>
-                    <h3>Cultural Programs</h3>
-                    <p>Dance, music, and dramatic arts workshops.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Gallery Section -->
-    <section id="gallery" class="section bg-light gallery-section">
-        <div class="container">
-            <div class="section-header reveal-up">
-                <h2 class="section-title text-center">Campus Gallery</h2>
-                <p class="section-description text-center">Glimpses of life at Murugu Matriculation.</p>
-            </div>
-
-            <div class="gallery-grid">
-                <div class="gallery-item reveal-up" data-src="https://lh3.googleusercontent.com/p/AF1QipNFEe4ol1aJBvNrqe8umtGvUe9x6LBkHVQXN29t=w1920-h1080-k-no">
-                    <img src="https://lh3.googleusercontent.com/p/AF1QipNFEe4ol1aJBvNrqe8umtGvUe9x6LBkHVQXN29t=w1920-h1080-k-no" alt="Campus View" loading="lazy">
-                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
-                </div>
-                <div class="gallery-item reveal-up" style="transition-delay: 0.1s;" data-src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFAmGz3Gjc6Mc_pvPaIRl_GbBuODlUrJbNfZq4Xf-nI1Pcp_lADlQk23s7gEAeCad-J49-nacE_a5fLEJFGS8I_ztdbLMX46Oab4hSzTGz651PFjCmhgqG8ADKQgJAjYLe-gg0=w1920-h1080-k-no">
-                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAFAmGz3Gjc6Mc_pvPaIRl_GbBuODlUrJbNfZq4Xf-nI1Pcp_lADlQk23s7gEAeCad-J49-nacE_a5fLEJFGS8I_ztdbLMX46Oab4hSzTGz651PFjCmhgqG8ADKQgJAjYLe-gg0=w1920-h1080-k-no" alt="School Event" loading="lazy">
-                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
-                </div>
-                <div class="gallery-item reveal-up" style="transition-delay: 0.2s;" data-src="https://lh3.googleusercontent.com/p/AF1QipNQlwehTyOz6hPdnOCnAZMai42iJtYJn4DATk6O=w1920-h1080-k-no">
-                    <img src="https://lh3.googleusercontent.com/p/AF1QipNQlwehTyOz6hPdnOCnAZMai42iJtYJn4DATk6O=w1920-h1080-k-no" alt="School Facility" loading="lazy">
-                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
-                </div>
-                <div class="gallery-item reveal-up" style="transition-delay: 0.3s;" data-src="https://lh3.googleusercontent.com/p/AF1QipPT-MC19VpwSIRVrliCqguBHEh1pL25g1iYRQTE=w1920-h1080-k-no">
-                    <img src="https://lh3.googleusercontent.com/p/AF1QipPT-MC19VpwSIRVrliCqguBHEh1pL25g1iYRQTE=w1920-h1080-k-no" alt="School Facility" loading="lazy">
-                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
-                </div>
-                <div class="gallery-item reveal-up" style="transition-delay: 0.4s;" data-src="https://lh3.googleusercontent.com/p/AF1QipNCEDP-8f911xxXxT--t-FOIzjRH8QEOfmdHyo8=w1920-h1080-k-no">
-                    <img src="https://lh3.googleusercontent.com/p/AF1QipNCEDP-8f911xxXxT--t-FOIzjRH8QEOfmdHyo8=w1920-h1080-k-no" alt="School Facility" loading="lazy">
-                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
-                </div>
-                <div class="gallery-item reveal-up" style="transition-delay: 0.5s;" data-src="https://lh3.googleusercontent.com/p/AF1QipOTtMQ1xxwJiMq6CDcTvRgl1pUsFlHqC5ZWGO11=w1920-h1080-k-no">
-                    <img src="https://lh3.googleusercontent.com/p/AF1QipOTtMQ1xxwJiMq6CDcTvRgl1pUsFlHqC5ZWGO11=w1920-h1080-k-no" alt="School Facility" loading="lazy">
-                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
-                </div>
-                <div class="gallery-item reveal-up" style="transition-delay: 0.6s;" data-src="https://lh3.googleusercontent.com/p/AF1QipORkj81y9igFe63nJ1M_vOxH9W7EQ8lhez2GZge=w1920-h1080-k-no">
-                    <img src="https://lh3.googleusercontent.com/p/AF1QipORkj81y9igFe63nJ1M_vOxH9W7EQ8lhez2GZge=w1920-h1080-k-no" alt="School Facility" loading="lazy">
-                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
-                </div>
-                <div class="gallery-item reveal-up" style="transition-delay: 0.7s;" data-src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAGr552uZsV6NGSHCM-3KmVKYj4nUrzhRjTxjHkuwWqoGS3a46_vJq1wutj1Rrb8fKCHpZzOVT4IUMTaXJYnvK_ukXGmrrxMZ_4aBfkwA62dPa0Qp_n0bNwH2hsrXwcLjIdskHEE=w1920-h1080-k-no">
-                    <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAGr552uZsV6NGSHCM-3KmVKYj4nUrzhRjTxjHkuwWqoGS3a46_vJq1wutj1Rrb8fKCHpZzOVT4IUMTaXJYnvK_ukXGmrrxMZ_4aBfkwA62dPa0Qp_n0bNwH2hsrXwcLjIdskHEE=w1920-h1080-k-no" alt="School Event" loading="lazy">
-                    <div class="gallery-overlay"><i class="fa-solid fa-expand"></i></div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Achievements & Testimonials -->
-    <section id="achievements" class="section achievements-section">
-        <div class="container">
-            <div class="dual-layout">
-                <!-- Achievements -->
-                <div class="achievements-content reveal-left">
-                    <h2 class="section-title">Our Achievements</h2>
-                    <ul class="timeline">
-                        <li>
-                            <div class="timeline-date">2023-2024</div>
-                            <div class="timeline-content">
-                                <h3>100% Board Exam Pass Rate</h3>
-                                <p>Over 50 students scored Centums in Mathematics and Science.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <div class="timeline-date">2023</div>
-                            <div class="timeline-content">
-                                <h3>District Sports Champions</h3>
-                                <p>Winners of the Tirupur District Inter-School Athletics Meet.</p>
-                            </div>
-                        </li>
-                        <li>
-                            <div class="timeline-date">2022</div>
-                            <div class="timeline-content">
-                                <h3>State Level Cultural Fest</h3>
-                                <p>Secured 1st prize in Group Dance and classical singing.</p>
-                            </div>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Testimonials -->
-                <div class="testimonials-content reveal-right">
-                    <h2 class="section-title">What Parents Say</h2>
-                    <div class="testimonial-slider">
-                        <div class="testimonial-slide active">
-                            <i class="fa-solid fa-quote-left quote-icon"></i>
-                            <p class="testimonial-text">"The school has provided an excellent environment for my child's overall development. The focus on both academics and sports is commendable."</p>
-                            <div class="testimonial-author">
-                                <h4>Mr. Ramesh Kumar</h4>
-                                <span>Parent of Class 10 Student</span>
+                    <div class="stats-row">
+                        <div class="stat-pill">
+                            <i class="fa-solid fa-book-bookmark"></i>
+                            <div>
+                                <strong id="stat-total-books">18</strong>
+                                <span>Textbooks</span>
                             </div>
                         </div>
-                        <!-- We will add JS to cycle these if needed, or just show one static for now, or CSS animation -->
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section bg-light contact-section">
-        <div class="container">
-            <div class="section-header reveal-up">
-                <h2 class="section-title text-center">Get In Touch</h2>
-                <p class="section-description text-center">Admissions are open. Contact us today.</p>
-            </div>
-
-            <div class="contact-grid">
-                <div class="contact-info reveal-left">
-                    <div class="info-item">
-                        <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
-                        <div>
-                            <h4>Address</h4>
-                            <p>8/3783B JP NAGAR, ANNA NAGAR,<br>PN ROAD NORTH, TIRUPUR 641602</p>
+                        <div class="stat-pill">
+                            <i class="fa-solid fa-list-check"></i>
+                            <div>
+                                <strong id="stat-total-chapters">120+</strong>
+                                <span>Chapters</span>
+                            </div>
                         </div>
-                    </div>
-                    <div class="info-item">
-                        <div class="info-icon"><i class="fa-solid fa-phone"></i></div>
-                        <div>
-                            <h4>Phone</h4>
-                            <p>+91 890-399-3399<br>Main Office: 8:00 a.m. – 5:00 p.m.</p>
+                        <div class="stat-pill">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            <div>
+                                <strong>English Medium</strong>
+                                <span>Complete Syllabus</span>
+                            </div>
                         </div>
-                    </div>
-                    <div class="info-item">
-                        <div class="info-icon"><i class="fa-solid fa-envelope"></i></div>
-                        <div>
-                            <h4>Email</h4>
-                            <p>muruguschool@gmail.com</p>
+                        <div class="stat-pill">
+                            <i class="fa-solid fa-chart-pie"></i>
+                            <div>
+                                <strong id="stat-overall-progress">0%</strong>
+                                <span>Syllabus Covered</span>
+                            </div>
                         </div>
-                    </div>
-                    <div class="map-container glass-border mt-4">
-                        <iframe src="https://maps.google.com/maps?q=Murugu%20Matric%20Higher%20Secondary%20School%20JP%20Nagar%20Koothampalayam%20Pirivu%2C%20PN%20Rd%2C%20Anna%20Nagar%2C%20Chettipalayam%2C%20Tamil%20Nadu%20641602%2C%20India&t=&z=14&ie=UTF8&iwloc=&output=embed" width="100%" height="250" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
                     </div>
                 </div>
 
-                <div class="contact-form-container reveal-right">
-                    <form class="contact-form glass-panel">
-                        <h3>Send us a Message</h3>
-                        <div class="form-group">
-                            <label for="name">Full Name</label>
-                            <input type="text" id="name" class="form-control" placeholder="Enter your name" required>
+                <!-- Exam Countdown Card -->
+                <div class="exam-countdown-card">
+                    <div class="countdown-header">
+                        <i class="fa-solid fa-calendar-day"></i>
+                        <span>TN HSC +2 Board Exam Countdown</span>
+                    </div>
+                    <div class="countdown-timer" id="countdown-timer">
+                        <div class="time-block">
+                            <span class="time-val" id="cd-days">00</span>
+                            <span class="time-lbl">Days</span>
                         </div>
-                        <div class="form-group">
-                            <label for="email">Email Address</label>
-                            <input type="email" id="email" class="form-control" placeholder="Enter your email" required>
+                        <div class="time-sep">:</div>
+                        <div class="time-block">
+                            <span class="time-val" id="cd-hours">00</span>
+                            <span class="time-lbl">Hours</span>
                         </div>
-                        <div class="form-group">
-                            <label for="phone">Phone Number</label>
-                            <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number">
+                        <div class="time-sep">:</div>
+                        <div class="time-block">
+                            <span class="time-val" id="cd-mins">00</span>
+                            <span class="time-lbl">Mins</span>
                         </div>
-                        <div class="form-group">
-                            <label for="message">Message</label>
-                            <textarea id="message" class="form-control" rows="4" placeholder="How can we help you?" required></textarea>
+                        <div class="time-sep">:</div>
+                        <div class="time-block">
+                            <span class="time-val" id="cd-secs">00</span>
+                            <span class="time-lbl">Secs</span>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fa-solid fa-paper-plane"></i></button>
-                    </form>
+                    </div>
+                    <div class="countdown-footer">
+                        <i class="fa-solid fa-bullseye"></i> Target: TN 12th Board Public Examination
+                    </div>
                 </div>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Rating Section -->
-    <section class="section rating-section">
-        <div class="container text-center">
-            <h2 class="section-title reveal-up">Rate Our Website</h2>
-            <p class="section-description text-center reveal-up">Let us know how you feel about your experience.</p>
-            
-            <div class="rating-wrapper reveal-up">
-                <div class="rating-container">
-                    <div class="rating-item" data-rating="0" title="0/10">😭<span class="rating-num">0</span></div>
-                    <div class="rating-item" data-rating="1" title="1/10">😢<span class="rating-num">1</span></div>
-                    <div class="rating-item" data-rating="2" title="2/10">😞<span class="rating-num">2</span></div>
-                    <div class="rating-item" data-rating="3" title="3/10">🙁<span class="rating-num">3</span></div>
-                    <div class="rating-item" data-rating="4" title="4/10">😐<span class="rating-num">4</span></div>
-                    <div class="rating-item" data-rating="5" title="5/10">🙂<span class="rating-num">5</span></div>
-                    <div class="rating-item" data-rating="6" title="6/10">😊<span class="rating-num">6</span></div>
-                    <div class="rating-item" data-rating="7" title="7/10">😀<span class="rating-num">7</span></div>
-                    <div class="rating-item" data-rating="8" title="8/10">😁<span class="rating-num">8</span></div>
-                    <div class="rating-item" data-rating="9" title="9/10">🥰<span class="rating-num">9</span></div>
-                    <div class="rating-item" data-rating="10" title="10/10">🤩<span class="rating-num">10</span></div>
+        <!-- Controls Toolbar: Streams Filter & Sorting -->
+        <section class="controls-section">
+            <div class="controls-container">
+                <!-- Stream Tabs -->
+                <div class="stream-pills-container">
+                    <div class="stream-pills" id="stream-pills">
+                        <button class="pill-btn active" data-stream="all">
+                            <i class="fa-solid fa-layer-group"></i> All Subjects
+                        </button>
+                        <button class="pill-btn" data-stream="science">
+                            <i class="fa-solid fa-atom"></i> Science & Maths
+                        </button>
+                        <button class="pill-btn" data-stream="commerce">
+                            <i class="fa-solid fa-briefcase"></i> Commerce & CA
+                        </button>
+                        <button class="pill-btn" data-stream="arts">
+                            <i class="fa-solid fa-landmark"></i> Arts & Humanities
+                        </button>
+                        <button class="pill-btn" data-stream="languages">
+                            <i class="fa-solid fa-book"></i> General English
+                        </button>
+                        <button class="pill-btn" data-stream="bookmarks">
+                            <i class="fa-solid fa-star"></i> Bookmarks (<span id="bookmark-count">0</span>)
+                        </button>
+                    </div>
                 </div>
-                <div id="rating-feedback" class="rating-feedback"></div>
+
+                <!-- Secondary Filters: Sorting & View Controls -->
+                <div class="secondary-filters">
+                    <div class="active-stream-indicator">
+                        <span class="filter-label"><i class="fa-solid fa-filter"></i> Stream:</span>
+                        <span id="active-stream-name" class="stream-badge-text">All 12th Standard Subjects</span>
+                    </div>
+
+                    <div class="view-and-sort">
+                        <select id="sort-select" class="sort-select" title="Sort Books">
+                            <option value="default">Default Order</option>
+                            <option value="name-asc">Subject Name (A-Z)</option>
+                            <option value="chapters-desc">Most Chapters</option>
+                            <option value="progress-desc">Highest Progress</option>
+                        </select>
+
+                        <div class="view-toggle">
+                            <button id="view-grid-btn" class="view-btn active" title="Grid View">
+                                <i class="fa-solid fa-grip"></i>
+                            </button>
+                            <button id="view-list-btn" class="view-btn" title="List View">
+                                <i class="fa-solid fa-list"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
             </div>
-        </div>
-    </section>
+        </section>
+
+        <!-- Active Filter Indicator & Results Header -->
+        <section class="results-header-section">
+            <div class="results-header">
+                <div class="results-info">
+                    <h3 id="current-view-heading">12th Grade English Medium Textbooks</h3>
+                    <p id="results-count-text">Showing all textbooks</p>
+                </div>
+                <div class="results-actions">
+                    <button id="reset-filters-btn" class="text-btn" style="display: none;">
+                        <i class="fa-solid fa-rotate-left"></i> Reset Filters
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Books Grid Showcase -->
+        <section class="books-showcase">
+            <div id="books-grid" class="books-grid">
+                <!-- Book Cards rendered dynamically via JavaScript -->
+            </div>
+
+            <!-- Empty State if no books found -->
+            <div id="empty-state" class="empty-state" style="display: none;">
+                <div class="empty-icon">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <h3>No Textbooks Found</h3>
+                <p>We couldn't find any textbooks matching your search.</p>
+                <button class="btn btn-primary" id="btn-clear-filters">
+                    <i class="fa-solid fa-arrow-rotate-right"></i> Reset Search
+                </button>
+            </div>
+        </section>
+    </main>
 
     <!-- Footer -->
-    <footer class="footer">
-        <div class="container footer-grid">
-            <div class="footer-brand">
-                <a href="#" class="logo footer-logo">
-                    <i class="fa-solid fa-graduation-cap"></i>
-                    <div class="logo-text">
-                        <h2>Murugu</h2>
-                        <p>Matric Hr Sec School</p>
-                    </div>
-                </a>
-                <p class="footer-motto">Think Good, Do Good.</p>
-                <div class="social-links">
-                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-                    <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+    <footer class="app-footer">
+        <div class="footer-container">
+            <div class="footer-col">
+                <div class="footer-brand">
+                    <div class="limbo-brand-title" style="font-size: 1.35rem;">LIMBO'S APP</div>
                 </div>
+                <p>An all-in-one English medium textbook companion for 12th Standard Higher Secondary Education (TN SCERT / Samacheer Kalvi).</p>
             </div>
-            
-            <div class="footer-links">
-                <h3>Quick Links</h3>
-                <ul>
-                    <li><a href="#about">About Us</a></li>
-                    <li><a href="#academics">Academics</a></li>
-                    <li><a href="#facilities">Facilities</a></li>
-                    <li><a href="#contact">Admissions</a></li>
+            <div class="footer-col">
+                <h4>Official Portals</h4>
+                <ul class="footer-links">
+                    <li><a href="https://www.tntextbooks.in/p/12th-standard-text-books.html" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i> TN Textbooks Portal</a></li>
+                    <li><a href="https://tnschools.gov.in/scert" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i> TN SCERT E-Books</a></li>
+                    <li><a href="https://www.dge.tn.gov.in" target="_blank" rel="noopener"><i class="fa-solid fa-up-right-from-square"></i> Directorate of Govt Examinations</a></li>
                 </ul>
             </div>
-
-            <div class="footer-links">
-                <h3>Resources</h3>
-                <ul>
-                    <li><a href="#">Student Portal</a></li>
-                    <li><a href="#">Parent Portal</a></li>
-                    <li><a href="#">Notice Board</a></li>
-                    <li><a href="#">Careers</a></li>
+            <div class="footer-col">
+                <h4>Study Tools</h4>
+                <ul class="footer-links">
+                    <li><a href="#" id="footer-formula-link"><i class="fa-solid fa-bolt"></i> 12th Formula Cheat Sheets</a></li>
+                    <li><a href="#" id="footer-timer-link"><i class="fa-solid fa-stopwatch"></i> Focus Pomodoro Timer</a></li>
+                    <li><a href="#" id="footer-papers-link"><i class="fa-solid fa-file-lines"></i> Board Exam Model Papers</a></li>
                 </ul>
             </div>
         </div>
-        <div class="footer-bottom container">
-            <p>&copy; 2026 Murugu Matric Higher Secondary School. All rights reserved.</p>
-            <p>Designed with <i class="fa-solid fa-heart" style="color: var(--primary);"></i> in Tirupur.</p>
+        <div class="footer-bottom">
+            <p>© 2026 LIMBO'S APP • Designed for Tamil Nadu 12th Standard Higher Secondary Students.</p>
         </div>
     </footer>
 
-    <!-- Lightbox Modal -->
-    <div id="lightbox" class="lightbox">
-        <span class="lightbox-close">&times;</span>
-        <img class="lightbox-content" id="lightbox-img">
+    <!-- ======================================================== -->
+    <!-- MODAL 1: IN-APP DIGITAL E-BOOK READER & FLIPBOOK VIEWER -->
+    <!-- ======================================================== -->
+    <div id="reader-modal" class="modal-overlay" style="display: none;">
+        <div class="reader-modal-dialog">
+            <!-- Reader Header -->
+            <div class="reader-header">
+                <div class="reader-title-area">
+                    <div class="modal-book-emblem" id="reader-book-icon-badge">
+                        <i class="fa-solid fa-calculator" id="reader-icon-elem"></i>
+                    </div>
+                    <div>
+                        <div class="reader-badge-row">
+                            <span class="reader-badge" id="reader-badge">Volume 1</span>
+                            <span class="reader-medium-badge">English Medium</span>
+                        </div>
+                        <h3 id="reader-book-title">Mathematics - Volume 1</h3>
+                    </div>
+                </div>
+                
+                <div class="reader-controls">
+                    <!-- Reader Mode Tabs -->
+                    <div class="reader-mode-switch">
+                        <button id="tab-digital-reader" class="reader-tab-btn active">
+                            <i class="fa-solid fa-book-open"></i> In-App E-Book Reader
+                        </button>
+                        <button id="tab-pdf-viewer" class="reader-tab-btn">
+                            <i class="fa-solid fa-file-pdf"></i> Full Flipbook PDF
+                        </button>
+                    </div>
+
+                    <div class="reader-font-controls">
+                        <button id="btn-font-dec" class="font-ctrl-btn" title="Decrease Font Size">A-</button>
+                        <button id="btn-font-inc" class="font-ctrl-btn" title="Increase Font Size">A+</button>
+                    </div>
+
+                    <button id="btn-print-chapter" class="reader-control-btn" title="Print / Save Chapter Notes">
+                        <i class="fa-solid fa-print"></i>
+                        <span>Print</span>
+                    </button>
+
+                    <a id="reader-download-btn" href="#" target="_blank" download class="reader-control-btn highlight-btn" title="Download Full Book PDF">
+                        <i class="fa-solid fa-download"></i>
+                        <span>Download</span>
+                    </a>
+
+                    <a id="reader-open-tab-btn" href="#" target="_blank" rel="noopener" class="reader-control-btn" title="Open Portal">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+
+                    <button id="reader-fullscreen-btn" class="reader-control-btn" title="Toggle Fullscreen">
+                        <i class="fa-solid fa-expand"></i>
+                    </button>
+
+                    <button id="reader-close-btn" class="reader-close-btn" title="Close Reader">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Reader Body Container -->
+            <div class="reader-body">
+                <!-- VIEW 1: IN-APP DIGITAL E-BOOK READER (100% Guaranteed to Load, Rich Lessons & Solved Problems) -->
+                <div id="digital-reader-view" class="digital-reader-view">
+                    <div class="digital-sidebar">
+                        <div class="digital-sidebar-header">
+                            <i class="fa-solid fa-list-ul"></i>
+                            <span>Table of Contents</span>
+                        </div>
+                        <div class="digital-chapter-nav" id="digital-chapter-nav">
+                            <!-- Populated dynamically with chapter buttons -->
+                        </div>
+                    </div>
+
+                    <div class="digital-content-viewport" id="digital-content-viewport">
+                        <!-- Populated dynamically with rich chapter notes, lessons, formulas, solved examples, Q&As -->
+                    </div>
+                </div>
+
+                <!-- VIEW 2: FULL FLIPBOOK PDF VIEWER (Internet Archive Embed Engine - Working & Clean) -->
+                <div id="pdf-viewer-view" class="pdf-viewer-view" style="display: none;">
+                    <div class="pdf-top-action-bar">
+                        <div class="pdf-status-info">
+                            <i class="fa-solid fa-book-open-cover" style="color: #3b82f6; font-size: 1.2rem;"></i>
+                            <div>
+                                <strong>Interactive Scanned Flipbook & Official Mirror</strong>
+                                <span>Read page-by-page scanned textbook pages with zoom, fullscreen, and download features</span>
+                            </div>
+                        </div>
+                        <div class="pdf-quick-actions">
+                            <a id="pdf-launch-tab-btn" href="#" target="_blank" rel="noopener" class="btn btn-primary btn-sm">
+                                <i class="fa-solid fa-up-right-from-square"></i> Open in Full Page
+                            </a>
+                            <a id="pdf-direct-download-btn" href="#" target="_blank" download class="btn btn-outline btn-sm">
+                                <i class="fa-solid fa-download"></i> Download Full PDF
+                            </a>
+                            <button id="btn-back-to-digital" class="btn btn-outline btn-sm">
+                                <i class="fa-solid fa-book-open"></i> In-App E-Book
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Flipbook Embed Frame -->
+                    <div class="reader-iframe-wrapper">
+                        <div class="reader-loader" id="reader-loader">
+                            <div class="spinner"></div>
+                            <p>Loading Interactive Flipbook...</p>
+                        </div>
+                        <iframe id="reader-iframe" src="" frameborder="0" webkitallowfullscreen="true" mozallowfullscreen="true" allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
 
+    <!-- ======================================================== -->
+    <!-- MODAL 2: CHAPTER SYLLABUS & PROGRESS TRACKER -->
+    <!-- ======================================================== -->
+    <div id="chapters-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-dialog chapters-dialog">
+            <div class="modal-header">
+                <div class="modal-title-box">
+                    <div class="modal-icon-badge" id="modal-book-icon"><i class="fa-solid fa-book"></i></div>
+                    <div>
+                        <h3 id="modal-book-title">Subject Chapters</h3>
+                        <p id="modal-book-meta">Volume 1 • 6 Chapters</p>
+                    </div>
+                </div>
+                <button class="modal-close-btn" id="chapters-modal-close" title="Close">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <!-- Progress Header in Modal -->
+                <div class="modal-progress-card">
+                    <div class="progress-info-row">
+                        <span><strong>Your Study Progress:</strong> <span id="modal-progress-text">0/6 Chapters Completed</span></span>
+                        <span class="progress-percent" id="modal-progress-percent">0%</span>
+                    </div>
+                    <div class="progress-bar-track">
+                        <div class="progress-bar-fill" id="modal-progress-bar" style="width: 0%;"></div>
+                    </div>
+                    <p class="progress-tip"><i class="fa-solid fa-lightbulb"></i> Check the box when you finish studying a chapter. Your progress is saved automatically!</p>
+                </div>
+
+                <!-- Chapters List -->
+                <div class="chapters-list" id="modal-chapters-list">
+                    <!-- Dynamically populated chapter cards with topics & checkboxes -->
+                </div>
+            </div>
+
+            <div class="modal-footer">
+                <button id="modal-open-reader-btn" class="btn btn-primary">
+                    <i class="fa-solid fa-book-open-reader"></i> Open In Reader
+                </button>
+                <button id="modal-mark-all-btn" class="btn btn-outline">
+                    <i class="fa-solid fa-check-double"></i> Mark All Done
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================== -->
+    <!-- MODAL 3: QUICK FORMULA & REVISION CHEAT SHEETS -->
+    <!-- ======================================================== -->
+    <div id="formula-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-dialog formula-dialog">
+            <div class="modal-header">
+                <div class="modal-title-box">
+                    <div class="modal-icon-badge formula-badge"><i class="fa-solid fa-bolt-lightning"></i></div>
+                    <div>
+                        <h3>12th Quick Formula & Concept Sheets</h3>
+                        <p>High-yield formulas, named reactions, and laws for rapid revision</p>
+                    </div>
+                </div>
+                <button class="modal-close-btn" id="formula-modal-close" title="Close">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <!-- Subject Tabs -->
+                <div class="formula-tabs" id="formula-tabs">
+                    <button class="formula-tab-btn active" data-subject="mathematics">
+                        <i class="fa-solid fa-calculator"></i> Mathematics
+                    </button>
+                    <button class="formula-tab-btn" data-subject="physics">
+                        <i class="fa-solid fa-atom"></i> Physics
+                    </button>
+                    <button class="formula-tab-btn" data-subject="chemistry">
+                        <i class="fa-solid fa-flask-vial"></i> Chemistry
+                    </button>
+                    <button class="formula-tab-btn" data-subject="accountancy">
+                        <i class="fa-solid fa-receipt"></i> Accountancy
+                    </button>
+                </div>
+
+                <!-- Formula Content Display -->
+                <div class="formula-content-area" id="formula-content-area">
+                    <!-- Populated dynamically from TN_REVISION_NOTES -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================== -->
+    <!-- MODAL 4: STUDY FOCUS POMODORO & EXAM COUNTDOWN -->
+    <!-- ======================================================== -->
+    <div id="timer-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-dialog timer-dialog">
+            <div class="modal-header">
+                <div class="modal-title-box">
+                    <div class="modal-icon-badge timer-badge"><i class="fa-solid fa-stopwatch"></i></div>
+                    <div>
+                        <h3>Study Focus Mode & Pomodoro</h3>
+                        <p>Boost your retention with focused 25-minute study intervals</p>
+                    </div>
+                </div>
+                <button class="modal-close-btn" id="timer-modal-close" title="Close">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <div class="pomodoro-container">
+                    <!-- Mode Pills -->
+                    <div class="pomodoro-modes">
+                        <button class="pomo-mode-btn active" data-time="1500" data-mode="study">Focus Study (25m)</button>
+                        <button class="pomo-mode-btn" data-time="300" data-mode="short-break">Short Break (5m)</button>
+                        <button class="pomo-mode-btn" data-time="900" data-mode="long-break">Long Break (15m)</button>
+                    </div>
+
+                    <!-- Circular Progress Timer -->
+                    <div class="pomo-timer-circle">
+                        <div class="pomo-time-display" id="pomo-display">25:00</div>
+                        <span class="pomo-status" id="pomo-status">Ready to Focus</span>
+                    </div>
+
+                    <!-- Controls -->
+                    <div class="pomo-controls">
+                        <button id="pomo-start-btn" class="btn btn-primary btn-lg">
+                            <i class="fa-solid fa-play"></i> Start Session
+                        </button>
+                        <button id="pomo-reset-btn" class="btn btn-outline">
+                            <i class="fa-solid fa-rotate-left"></i> Reset
+                        </button>
+                    </div>
+
+                    <!-- Completed Sessions Streak -->
+                    <div class="pomo-stats">
+                        <div class="pomo-stat-item">
+                            <i class="fa-solid fa-fire"></i>
+                            <span>Completed Today: <strong id="pomo-streak">0</strong> sessions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================== -->
+    <!-- MODAL 5: MODEL QUESTION PAPERS & BLUEPRINTS -->
+    <!-- ======================================================== -->
+    <div id="papers-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-dialog papers-dialog">
+            <div class="modal-header">
+                <div class="modal-title-box">
+                    <div class="modal-icon-badge papers-badge"><i class="fa-solid fa-file-lines"></i></div>
+                    <div>
+                        <h3>TN 12th Board Model & Question Papers</h3>
+                        <p>Official Directorate of Government Examinations (DGE) question papers & keys</p>
+                    </div>
+                </div>
+                <button class="modal-close-btn" id="papers-modal-close" title="Close">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="modal-body">
+                <div class="papers-table-wrapper">
+                    <table class="papers-table">
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Exam Session</th>
+                                <th>Resource Type</th>
+                                <th>Access</th>
+                            </tr>
+                        </thead>
+                        <tbody id="papers-table-body">
+                            <!-- Populated from TN_MODEL_PAPERS -->
+                        </tbody>
+                    </table>
+                </div>
+                <div class="papers-note">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    <span>All question papers and answer keys are sourced from the official DGE Tamil Nadu portal (dge.tn.gov.in).</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification Element -->
+    <div id="toast" class="toast" style="display: none;">
+        <i class="fa-solid fa-circle-check toast-icon"></i>
+        <span id="toast-message">Action successful</span>
+    </div>
+
+    <!-- JavaScript Files -->
+    <script src="data/booksData.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
